@@ -5,7 +5,7 @@
 ; ============================================================
 
 #define AppName      "Gestión de Contraseñas"
-#define AppVersion   "1.0.0"
+#define AppVersion   "1.1.0"
 #define AppPublisher "JMCJ"
 #define AppURL       "https://github.com/JesusC2101/CGestionC"
 #define AppExeName   "GestionContrasenas.exe"
@@ -62,8 +62,11 @@ Name: "quicklaunch";   Description: "Crear icono en la barra de &tareas"; GroupD
 ; Ejecutable principal (self-contained, un único .exe)
 Source: "{#SourceDir}\{#AppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 
-; Icono (para accesos directos con resolución correcta)
+; Icono
 Source: "{#IconFile}"; DestDir: "{app}"; Flags: ignoreversion
+
+; Historial de cambios
+Source: "..\CHANGELOG.md"; DestDir: "{app}"; DestName: "Cambios.txt"; Flags: ignoreversion isreadme
 
 [Icons]
 ; Menú Inicio
