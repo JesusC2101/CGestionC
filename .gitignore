@@ -1,0 +1,22 @@
+# Build
+bin/
+obj/
+publish/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Base de datos local (datos del usuario)
+*.db
+*.db-shm
+*.db-wal
+
+# Instalador compilado (se sube solo como asset del release)
+Installer/Output/
